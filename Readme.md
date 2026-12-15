@@ -24,7 +24,7 @@ I build prototypes to test product ideas before they reach a roadmap. This GitHu
 
 | Project | The problem | What I built |
 |---|---|---|
-| [**Restaurant Recommender**](REPO_URL) | Too many options and filters make choosing a restaurant slow | A full-stack LLM app (OpenAI API + Zomato dataset from Hugging Face) that recommends restaurants based on a user's filters |
+| [**Restaurant Recommender**] https://github.com/YashKTJadhav1999/TasteFinder---Zomato-Milestone | Too many options and filters make choosing a restaurant slow | A full-stack LLM app (OpenAI API + Zomato dataset from Hugging Face) that recommends restaurants based on a user's filters |
 | [**Zobot**](LINK) | Users kept raising repetitive support queries about navigating the dashboard | An AI navigation assistant prototyped in Lovable, which **cut support workload by 10%** in testing |
 | [**Swiggy "StepOut"**](LINK) | Swiggy's retention depends on food delivery alone | A product strategy for a going-out vertical (events + restaurant bookings): user segments, value proposition, and monetisation |
 
