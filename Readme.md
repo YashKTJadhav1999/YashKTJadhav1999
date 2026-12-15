@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/yash-jadhav1999"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://nextleap.app/portfolio/yash-jadhav-4r41"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://drive.google.com/file/d/1MGrIyZhAgcU7d-77IIjglwqQ5PbmbHcV/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-EA4335?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
+  <a href="https://drive.google.com/file/d/1wsW8hu2cpLb9l9sWooTN4VOpZz5jIjU7/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-EA4335?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
 </p>
 
 ---
